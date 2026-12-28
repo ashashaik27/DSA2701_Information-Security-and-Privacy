@@ -1,0 +1,7 @@
+incidents = {
+    "unauthorized reading of a student record":"confidentiality",
+    "changing a mark without permission":"Integrity",
+    "A portal outage during regisstration":"Availability"
+    }
+for incident, goal in incidents.items():
+    print(f"{incident}->{goal}")
